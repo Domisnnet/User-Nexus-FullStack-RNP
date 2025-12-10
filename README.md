@@ -1,10 +1,10 @@
 
 # 🚀 Projeto Full Stack CRUD (React | Node.js | Prisma | SQLite)
 
-![GitHub repo size](https://img.shields.io/github/repo-size/Domisnnet/Banco-de-dados-Orm-SQL?style=for-the-badge)
-![GitHub last commit](https://img.shields.io/github/last-commit/Domisnnet/Banco-de-dados-Orm-SQL?style=for-the-badge)
-![GitHub issues](https://img.shields.io/github/issues/Domisnnet/Banco-de-dados-Orm-SQL?style=for-the-badge)
-![GitHub license](https://img.shields.io/github/license/Domisnnet/Banco-de-dados-Orm-SQL?style=for-the-badge)
+![GitHub repo size](https://img.shields.io/github/repo-size/Domisnnet/DB-Orm-SQL?style=for-the-badge)
+![GitHub last commit](https://img.shields.io/github/last-commit/Domisnnet/DB-Orm-SQL?style=for-the-badge)
+![GitHub issues](https://img.shields.io/github/issues/Domisnnet/DB-Orm-SQL?style=for-the-badge)
+![GitHub license](https://img.shields.io/github/license/Domisnnet/DB-Orm-SQL?style=for-the-badge)
 
 ---
 
