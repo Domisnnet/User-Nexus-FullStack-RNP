@@ -84,7 +84,7 @@ export default function App() {
           <p>Full Stack CRUD - React + Node + Prisma</p>
         </div>
         <button
-          className="toggle-tema"
+          className="toggle-theme"
           type="button"
           aria-label="Alternar tema"
           onClick={() => setTemaEscuro((atual) => !atual)}
@@ -199,7 +199,7 @@ export default function App() {
         </section>
       </main>
       <footer className="rodape">
-        <span>© User Nexus - Full Stack</span>
+        <span>© User Nexus - Full Stack - Todos os Direitos Reservados</span>
         <span>RNP - React + Node + Prisma</span>
       </footer>
     </>
