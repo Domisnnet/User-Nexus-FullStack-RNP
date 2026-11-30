@@ -1,184 +1,212 @@
+![Repo Size](https://img.shields.io/github/repo-size/Domisnnet/User-Nexus-FullStack-Rnp?style=flat&label=REPO%20SIZE&labelColor=2d333b&color=0969da)
+![Stars](https://img.shields.io/github/stars/Domisnnet/User-Nexus-FullStack-Rnp?style=flat&label=STARS&labelColor=2d333b&color=0969da)
+![Last Commit](https://img.shields.io/github/last-commit/Domisnnet/User-Nexus-FullStack-Rnp?style=flat&label=LAST%20COMMIT&labelColor=2d333b&color=2ea44f)
+![Version](https://img.shields.io/badge/Version-RNP-0969da?style=flat&label=VERSION&labelColor=2d333b&color=0969da)
 
-# 🚀 Projeto Full Stack CRUD (React | Node.js | Prisma | SQLite)
+<h2 id="sobre-o-projeto">1. ⭐ User Nexus - Full Stack CRUD 🔗</h2>
 
-![GitHub repo size](https://img.shields.io/github/repo-size/Domisnnet/DB-Orm-SQL?style=for-the-badge)
-![GitHub last commit](https://img.shields.io/github/last-commit/Domisnnet/DB-Orm-SQL?style=for-the-badge)
-![GitHub issues](https://img.shields.io/github/issues/Domisnnet/DB-Orm-SQL?style=for-the-badge)
-![GitHub license](https://img.shields.io/github/license/Domisnnet/DB-Orm-SQL?style=for-the-badge)
+![Status do Deploy](https://img.shields.io/badge/Status-Online-brightgreen?style=flat&logo=firebase&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square=react&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square=nodedotjs&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square=prisma&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square=sqlite&logoColor=white)
+![Hosting](https://img.shields.io/badge/Firebase%20Hosting-FFCA28?style=flat-square=firebase&logoColor=black)
+[![Licença MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://github.com/Domisnnet/User-Nexus-FullStack-Rnp/blob/main/LICENSE)
 
----
-
-## 📖 Sumário
-
-- [🚀 Projeto Full Stack CRUD (React | Node.js | Prisma | SQLite)](#-projeto-full-stack-crud-react--nodejs--prisma--sqlite)
-  - [📖 Sumário](#-sumário)
-  - [🧩 Descrição do Projeto](#-descrição-do-projeto)
-  - [⚙️ Tecnologias Utilizadas](#️-tecnologias-utilizadas)
-  - [🧱 Backend (Node.js + Prisma)](#-backend-nodejs--prisma)
-    - [1. Instalação das Dependências](#1-instalação-das-dependências)
-    - [2. Configurar o Banco de Dados](#2-configurar-o-banco-de-dados)
-    - [3. Iniciar o Servidor](#3-iniciar-o-servidor)
-  - [⚛️ Frontend (React com Vite)](#️-frontend-react-com-vite)
-    - [1. Instalar Dependências](#1-instalar-dependências)
-    - [2. Criar Variáveis de Ambiente](#2-criar-variáveis-de-ambiente)
-    - [3. Iniciar o Frontend](#3-iniciar-o-frontend)
-  - [📌 Rotas da API](#-rotas-da-api)
-  - [💻 Funcionalidades do Frontend](#-funcionalidades-do-frontend)
-  - [📂 Estrutura do Projeto](#-estrutura-do-projeto)
-  - [🧠 Próximos Passos e Melhorias](#-próximos-passos-e-melhorias)
-  - [👨‍💻 Autor](#-autor)
-  - [📝 Licença](#-licença)
+Bem-vindo ao repositório oficial do **User Nexus**! Este é um CRUD Full Stack completo criado com **React + Node + Prisma - RNP**, com front-end hospedado no **Firebase Hosting** e back-end hospedado no **Render**. O projeto permite cadastrar, listar, editar e deletar usuários, com tema claro/escuro, KPIs em tempo real e design glassmorphism.
 
 ---
 
-## 🧩 Descrição do Projeto
+## 📚 Tabela de Conteúdo
 
-Este é um **projeto Full Stack CRUD** desenvolvido com **React**, **Node.js**, **Express**, **Prisma** e **SQLite**.
-O objetivo é demonstrar a integração entre **frontend e backend**, aplicando conceitos modernos de desenvolvimento com ORM, rotas RESTful e banco de dados relacional.
-
----
-
-## ⚙️ Tecnologias Utilizadas
-
-| Categoria          | Tecnologia          | Descrição                                                                        |
-| :----------------- | :------------------ | :------------------------------------------------------------------------------- |
-| **Frontend**       | React (com Vite)    | Interface de usuário para interação.                                             |
-| **Backend**        | Node.js com Express | API RESTful responsável pela lógica de negócios.                                 |
-| **ORM**            | Prisma              | Mapeamento Objeto-Relacional para interagir com o banco de dados.                |
-| **Banco de Dados** | SQLite              | Banco de dados leve baseado em arquivo (`db.sqlite`) usado para desenvolvimento. |
+| 💻 O Projeto | 🛠 Técnico | 🤝 Comunidade |
+| :-----------: | :-------: | :------------: |
+| [![1. Sobre](https://img.shields.io/badge/1%20-%20Sobre-4CAF50)](#sobre-o-projeto) | [![5. Destaques](https://img.shields.io/badge/5%20-%20Destaques-607D8B)](#destaques-tecnicos) | [![9. Código](https://img.shields.io/badge/9%20-%20Código-795548)](#codigo-fonte) |
+| [![2. Techs](https://img.shields.io/badge/2%20-%20Techs-2196F3)](#tecnologias-utilizadas) | [![6. Instalação](https://img.shields.io/badge/6%20-%20Instalação-009688)](#instalacao) | [![10. Créditos](https://img.shields.io/badge/10%20-%20Créditos-607D8B)](#creditos) |
+| [![3. Acessar](https://img.shields.io/badge/3%20-%20Acessar-FF9800)](#como-acessar) | [![7. Contribuir](https://img.shields.io/badge/7%20-%20Contribuir-3F51B5)](#como-contribuir) | [![11. Licença](https://img.shields.io/badge/11%20-%20Licença-E91E63)](#licenca) |
+| [![4. Funções](https://img.shields.io/badge/4%20-%20Funções-9C27B0)](#funcionalidades) | [![8. FAQ](https://img.shields.io/badge/8%20-%20FAQ-FFC107)](#faq) | [![12. Perfil](https://img.shields.io/badge/12%20-%20Perfil-212121)](#perfil-do-github) |
 
 ---
 
-## 🧱 Backend (Node.js + Prisma)
+<h2 id="tecnologias-utilizadas">2. ⚙ Tecnologias Utilizadas</h2>
 
-### 1. Instalação das Dependências
+| Camada | Tecnologias | Descrição |
+| :----- | :---------- | :-------- |
+| **Front-end** | ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)| Interface do CRUD com componentes e estados. |
+| **Build** | ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)| Build rápido do front-end React. |
+| **Back-end** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)| API REST com as rotas de usuários. |
+| **ORM** | ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)| ORM para modelar e acessar o banco de dados. |
+| **Banco** | ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)| Banco de dados leve em arquivo único. |
+| **HTTP** | ![Axios](https://img.shields.io/badge/Axios-5A29E4?style=flat-square&logo=axios&logoColor=white)| Requisições HTTP entre front-end e back-end. |
+| **Hosting Front** | ![Firebase](https://img.shields.io/badge/Firebase%20Hosting-FFCA28?style=flat-square&logo=firebase&logoColor=black) | Hospedagem estática do front-end. |
+| **Hosting Back** | ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)| Hospedagem do back-end Node + Prisma. |
 
+---
+
+<h2 id="como-acessar">3. 🚀 Como Acessar</h2>
+
+Clique no botão abaixo para abrir o User Nexus online:
+
+<div align="left">
+  <a href="https://user-nexus-fullstack.web.app" target="_blank">
+    <img alt="Botão Acessar" src="src/assets/images/botão.webp" 
+    />
+  </a>
+</div>
+
+---
+
+<h2 id="funcionalidades">4. 🧩 Funcionalidades Principais</h2>
+
+| Funcionalidade | Descrição |
+| :------------- | :-------- |
+| ➕ **Cadastrar Usuário** | Formulário com nome e e-mail para criar um novo usuário via `POST /usuarios`. |
+| 📋 **Listar Usuários** | Lista atualizada automaticamente após cada operação, com ID, nome e e-mail. |
+| ✏ **Editar Usuário** | Preenche o formulário com os dados do usuário para atualizar via `PUT /usuarios/:id`. |
+| 🗑 **Deletar Usuário** | Remove o usuário com confirmação via `DELETE /usuarios/:id`. |
+| 🌗 **Tema Claro / Escuro** | Alternância de tema com persistência em `localStorage`. |
+| 📊 **KPIs em Tempo Real** | Total de usuários, porta do back-end e porta do front-end exibidos no topo.                                                                                  |
+| 💬 **Status da Operação** | Mensagem de sucesso ou erro após cada ação no CRUD.      |
+
+---
+
+<h2 id="destaques-tecnicos">5. 💻 Destaques Técnicos</h2>
+
+### 🔗 Front Conectado ao Back via Variável de Ambiente
+
+O front-end lê a URL da API de `VITE_API_BASE_URL`. Em produção, o arquivo `front-end/app-react/.env.production` aponta para o Render:
+
+```bash
+VITE_API_BASE_URL=https://user-nexus-back-end.onrender.com/
+```
+
+### ⚙ Deploy do Back com Blueprint do Render
+
+O back-end sobe pelo arquivo `render.yaml` na raiz do repositório, com build que instala as dependências, gera o client do Prisma e aplica as migrations:
+
+```yaml
+buildCommand: npm install && npx prisma generate && npx prisma migrate deploy
+startCommand: npm start
+healthCheckPath: /usuarios
+```
+
+---
+
+<h2 id="instalacao">6. 🚀 Instalação e Configuração Local</h2>
+
+```bash
+# Clonar o repositório
+git clone https://github.com/Domisnnet/User-Nexus-FullStack-Rnp.git
+```
+
+# Acessar a pasta
+```bash
+cd User-Nexus-FullStack-Rnp
+```
+# Instalar e rodar o back-end
 ```bash
 cd back-end
 npm install
-```
-
-### 2. Configurar o Banco de Dados
-
-Este projeto utiliza o **SQLite**.
-Execute as migrações do Prisma para criar o banco e a tabela `Usuario`:
-
-```bash
-npx prisma migrate dev --name init
-```
-
-💡 O arquivo `db.sqlite` será criado automaticamente em `back-end/prisma`.
-
-### 3. Iniciar o Servidor
-
-```bash
 npm start
-# ou
-node index.js
 ```
 
-Acesse a API:
-👉 [http://localhost:3001](http://localhost:3001)
-
----
-
-## ⚛️ Frontend (React com Vite)
-
-### 1. Instalar Dependências
-
+# Em outro terminal, instalar e rodar o front-end 
 ```bash
-cd ../front-end/app-react
+cd front-end/app-react
 npm install
-```
-
-### 2. Criar Variáveis de Ambiente
-
-Crie o arquivo `.env.local` na raiz de `app-react`:
-
-```bash
-# front-end/app-react/.env.local
-VITE_API_BASE_URL=http://localhost:3001/
-```
-
-### 3. Iniciar o Frontend
-
-```bash
 npm run dev
 ```
 
-A aplicação será executada em:
-👉 [http://localhost:5173](http://localhost:5173)
-
----
-
-## 📌 Rotas da API
-
-```text
-GET    /usuarios         -> Lista todos os usuários cadastrados
-POST   /usuarios         -> Cria um novo usuário ({ nome, email })
-PUT    /usuarios/:id     -> Atualiza os dados de um usuário específico
-DELETE /usuarios/:id     -> Remove um usuário do banco de dados
-```
-
----
-
-## 💻 Funcionalidades do Frontend
-
-A aplicação React permite:
-
-* **Create:** Cadastro de novos usuários via formulário
-* **Read:** Exibição da lista de usuários
-* **Update:** Edição de um usuário existente
-* **Delete:** Remoção de usuários
-
----
-
-## 📂 Estrutura do Projeto
+Para o front local falar com o back local, crie `front-end/app-react/.env` com:
 
 ```bash
-Banco-de-dados-Orm-SQL/
-├── back-end/
-│   ├── prisma/
-│   │   ├── schema.prisma
-│   │   └── db.sqlite
-│   ├── index.js
-│   ├── package.json
-│   └── ...
-│
-├── front-end/
-│   └── app-react/
-│       ├── src/
-│       │   ├── components/
-│       │   ├── pages/
-│       │   └── main.jsx
-│       ├── .env.local
-│       └── package.json
-│
-└── README.md
+VITE_API_BASE_URL=http://localhost:3001/
 ```
 
 ---
 
-## 🧠 Próximos Passos e Melhorias
+<h2 id="como-contribuir">7. 🤝 Como Contribuir</h2>
 
-* ✅ Adicionar validação de formulários (React Hook Form ou Zod)
-* ✅ Implementar feedback visual com Toasts (React Toastify)
-* ✅ Criar Dockerfile e `docker-compose` para ambiente completo
-* ✅ Adicionar testes automatizados (Jest / Vitest)
-* ✅ Implantar o app no Render / Vercel
+Siga os passos abaixo para sugerir melhorias:
+
+|  Fase  | Ação | Link / Comando |
+| :----: | :--- | :------------- |
+| **01** | **Fork** | [![Fork](https://img.shields.io/badge/-Fazer%20Fork-blue?style=flat-square&logo=github)](https://github.com/Domisnnet/User-Nexus-FullStack-Rnp/fork) |
+| **02** | **Branch** | `git checkout -b feature/MinhaMelhoria`           |
+| **03** | **Commit** | `git commit -m 'feat: add nova funcionalidade'`                                                          |
+| **04** | **Push**   | `git push origin feature/MinhaMelhoria`                                                            |
+| **05** | **PR**     | [![Abrir PR](https://img.shields.io/badge/-Abrir%20PR-green?style=flat-square&logo=git)](https://github.com/Domisnnet/User-Nexus-FullStack-Rnp/compare) |
+
+### 🐛 Encontrou um problema?
+
+[![Issues Abertas](https://img.shields.io/github/issues/Domisnnet/User-Nexus-FullStack-Rnp?style=flat-square&color=red&logo=github)](https://github.com/Domisnnet/User-Nexus-FullStack-Rnp/issues)
+[![Report Bug](https://img.shields.io/badge/Reportar-Erro-critical?style=flat-square&logo=github)](https://github.com/Domisnnet/User-Nexus-FullStack-Rnp/issues/new)
 
 ---
 
-## 👨‍💻 Autor
+<h2 id="faq">8. 🧠 Perguntas Frequentes</h2>
+
+<details>
+<summary><strong>Por que a primeira abertura demora? ❓</strong></summary>
+<p>⏳ <strong>Resposta:</strong> O back-end está no plano gratuito do Render, que dorme após um período sem uso. A primeira requisição acorda o serviço e pode levar cerca de 50 segundos. Depois disso, fica rápido.</p>
+</details>
+
+<details>
+<summary><strong>Onde ficam salvos os usuários? ❓</strong></summary>
+<p>🗄 <strong>Resposta:</strong> No banco SQLite gerenciado pelo Prisma, rodando junto com o back-end no Render.</p>
+</details>
+
+<details>
+<summary><strong>Como o front sabe qual back-end usar? ❓</strong></summary>
+<p>🔗 <strong>Resposta:</strong> Pela variável <code>VITE_API_BASE_URL</code>. Em produção ela aponta para o Render e em desenvolvimento para <code>http://localhost:3001/</code>.</p>
+</details>
+
+<details>
+<summary><strong>Posso utilizar este projeto como base para o meu portfólio? ❓</strong></summary>
+<p>🤝 <strong>Resposta:</strong> Com certeza! O projeto é <strong>Open Source</strong> sob a <strong>Licença MIT</strong>. Sinta-se livre para clonar, estudar e adaptar — apenas lembre-se de dar os devidos créditos ao autor original.</p>
+</details>
+
+---
+
+<h2 id="codigo-fonte">9. 💻 Código Fonte</h2>
+
+Explore o projeto completo no repositório oficial:
+
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+[![Repositório](https://img.shields.io/badge/Repositório-Domisnnet%2FUser--Nexus--FullStack--Rnp-E91E63?style=for-the-badge&logo=github&labelColor=0d1117)](https://github.com/Domisnnet/User-Nexus-FullStack-Rnp)
+
+---
+
+<h2 id="creditos">10. 📝 Créditos & Reconhecimentos</h2>
+
+| Atribuição | Responsável / Recurso | Descrição |
+| :--------- | :-------------------- | :---------- |
+| **Full Stack Dev** | **DomisDev** | Design, front-end, back-end e configuração de deploy. |
+| **Hosting Front**  | **Firebase Hosting** | Hospedagem estática do front-end React. |
+| **Hosting Back**   | **Render** | Hospedagem do back-end Node + Prisma. |
+| **Banco / ORM**    | **SQLite / Prisma** | Persistência dos dados dos usuários. |
+
+---
+
+<h2 id="licenca">11. 📄 Licença</h2>
+
+Este projeto está sob a [![Licença MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://github.com/Domisnnet/User-Nexus-FullStack-Rnp/blob/main/LICENSE)
+
+---
+
+<h2 id="perfil-do-github">12. 👨💻 Perfil do GitHub</h2>
 
 <a href="https://github.com/Domisnnet">
-    <img src="src/imagens/DomisDev.png" width="60px" height="60px" alt="Acessar perfil GitHub">
-    DomisDev
+  <img src="src/assets/images/DomisDev.png" alt="DomisDev GitHub">
 </a>
 
----
-
-## 📝 Licença
-
-Este projeto está sob a licença **MIT** — sinta-se à vontade para utilizar e modificar.
-Consulte o arquivo [LICENSE](./LICENSE) para mais detalhes.
+&nbsp;
+<p align="center">
+  <a href="#sobre-o-projeto">
+    <img src=
+      "https://img.shields.io/badge/⬆%20VOLTAR%20AO%20TOPO-26FF00?style=flat&labelColor=111827&color=0A0F1C" alt="Voltar ao topo" style="height: 30px;"
+    >
+  </a>
+</p>

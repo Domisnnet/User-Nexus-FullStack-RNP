@@ -1,3 +1,5 @@
+@charset "UTF-8";
+
 /* ======================================================
   ♻️ Reset
 ====================================================== */
@@ -12,12 +14,11 @@
 ====================================================== */
 :root {
   --bg: #eef2f7;
-  --card: rgba(255, 255, 255, .75);
-  --header: rgba(255, 255, 255, .92);
-  --header-borda: rgba(15, 23, 42, .14);
+  --card: rgba(255, 255, 255, .7);
+  --home-borda: rgba(0, 0, 0, 0.5);
   --texto: #0f172a;
   --muted: #64748b;
-  --borda: rgba(255, 255, 255, .6);
+  --borda: rgba(255, 255, 255, .7);
   --azul: #36a2eb;
   --verde: #22c55e;
   --vermelho: #ef4444;
@@ -33,15 +34,12 @@ body {
   flex-direction: column;
   font-family: "Segoe UI", system-ui, sans-serif;
   background: linear-gradient(135deg, #bfdbfe 0%, #c7d2fe 35%, #ddd6fe 60%, #a7f3d0 100%);
-  background-attachment: fixed;
   color: var(--texto);
 }
 
 body.dark-mode {
   --bg: #0f172a;
   --card: rgba(22, 33, 58, .75);
-  --header: rgba(11, 18, 38, .92);
-  --header-borda: rgba(255, 255, 255, .18);
   --texto: #f8fafc;
   --muted: #94a3b8;
   --borda: rgba(255, 255, 255, .12);
@@ -60,16 +58,27 @@ body.dark-mode {
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  background: var(--header);
+  background: var(--card);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   border: 0;
-  border-bottom: 2px solid var(--header-borda);
+  border-bottom: 3px solid var(--home-borda);
   border-radius: 0;
-  box-shadow: 0 8px 32px rgba(0, 0, 0, .14);
-  position: sticky;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.7);
   top: 0;
   z-index: 10;
+}
+
+.logo-wrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  width: 65px;
+  height: 65px;
+  object-fit: contain;
 }
 
 .topo h1 {
@@ -85,9 +94,9 @@ body.dark-mode {
 /* ======================================================
   🌙 Toggle Tema
 ====================================================== */
-.toggle-tema {
+.toggle-theme {
   color: var(--texto);
-  border: 2px solid var(--borda);
+  border: 3px solid var(--texto);
   background: var(--card);
   backdrop-filter: blur(12px);
   width: 65px;
@@ -101,14 +110,14 @@ body.dark-mode {
   flex-shrink: 0;
 }
 
-#toggle-theme .icon {
+.toggle-theme .icon {
   width: 30px;
   height: 30px;
   display: block;
 }
 
-body:not(.dark-mode) #toggle-theme .moon { display: none; }
-body.dark-mode #toggle-theme .sun { display: none; }
+body:not(.dark-mode) .toggle-theme .moon { display: none; }
+body.dark-mode .toggle-theme .sun { display: none; }
 
 /* ======================================================
   📦 Layout - Container
@@ -136,8 +145,8 @@ body.dark-mode #toggle-theme .sun { display: none; }
   background: var(--card);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border: 2px solid var(--borda);
-  box-shadow: 0 8px 32px rgba(0, 0, 0, .08);
+  border: 3px solid var(--borda);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.7);
 }
 
 .card h2 {
@@ -150,7 +159,7 @@ body.dark-mode #toggle-theme .sun { display: none; }
 ====================================================== */
 .kpis {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 16px;
 }
 
@@ -259,7 +268,7 @@ body.dark-mode .formulario input {
 }
 
 /* ======================================================
-   ⚙ Usuarios
+  ⚙ Usuarios
 ====================================================== */
 .lista {
   list-style: none;
@@ -329,11 +338,13 @@ body.dark-mode .formulario input {
   color: var(--muted);
   font-size: 13px;
   flex-wrap: wrap;
-  background: var(--header);
+  background: var(--card);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   border: 0;
-  border-top: 2px solid var(--header-borda);
+  border-top: 3px solid var(--home-borda);
+  border-radius: 0;
+  box-shadow: 8px 0 32px rgba(0, 0, 0, 0.7);
 }
 
 /* ======================================================
