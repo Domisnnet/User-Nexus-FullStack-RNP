@@ -1,7 +1,7 @@
 ![Repo Size](https://img.shields.io/github/repo-size/Domisnnet/User-Nexus-FullStack-Rnp?style=flat&label=REPO%20SIZE&labelColor=2d333b&color=0969da)
 ![Stars](https://img.shields.io/github/stars/Domisnnet/User-Nexus-FullStack-Rnp?style=flat&label=STARS&labelColor=2d333b&color=0969da)
 ![Last Commit](https://img.shields.io/github/last-commit/Domisnnet/User-Nexus-FullStack-Rnp?style=flat&label=LAST%20COMMIT&labelColor=2d333b&color=2ea44f)
-![Version](https://img.shields.io/badge/Version-RNP-0969da?style=flat&label=VERSION&labelColor=2d333b&color=0969da)
+![Version](https://img.shields.io/badge/Version-1.0.0-0969da?style=flat&label=VERSION&labelColor=2d333b&color=0969da)
 
 <h2 id="sobre-o-projeto">1. ⭐ User Nexus - Full Stack CRUD 🔗</h2>
 
@@ -50,8 +50,7 @@ Clique no botão abaixo para abrir o User Nexus online:
 
 <div align="left">
   <a href="https://user-nexus-fullstack.web.app" target="_blank">
-    <img alt="Botão Acessar" src="src/assets/images/botão.webp" 
-    />
+    <img alt="Botão Acessar" src="src/assets/images/botão.webp" height="70" />
   </a>
 </div>
 
@@ -200,7 +199,7 @@ Este projeto está sob a [![Licença MIT](https://img.shields.io/badge/License-M
 <h2 id="perfil-do-github">12. 👨💻 Perfil do GitHub</h2>
 
 <a href="https://github.com/Domisnnet">
-  <img src="src/assets/images/DomisDev.png" alt="DomisDev GitHub">
+  <img src="src/assets/images/DomisDev.png" width="90" alt="Acessar perfil GitHub" >
 </a>
 
 &nbsp;
