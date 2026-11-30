@@ -1,7 +1,7 @@
 ![Repo Size](https://img.shields.io/github/repo-size/Domisnnet/User-Nexus-FullStack-Rnp?style=flat&label=REPO%20SIZE&labelColor=2d333b&color=0969da)
 ![Stars](https://img.shields.io/github/stars/Domisnnet/User-Nexus-FullStack-Rnp?style=flat&label=STARS&labelColor=2d333b&color=0969da)
 ![Last Commit](https://img.shields.io/github/last-commit/Domisnnet/User-Nexus-FullStack-Rnp?style=flat&label=LAST%20COMMIT&labelColor=2d333b&color=2ea44f)
-![Version](https://img.shields.io/badge/Version-1.0.0-0969da?style=flat&label=VERSION&labelColor=2d333b&color=0969da)
+![Version](https://img.shields.io/badge/Version-1.0.0-0969da?style=flat&label=react&labelColor=2d333b&color=0969da)
 
 <h2 id="sobre-o-projeto">1. ⭐ User Nexus - Full Stack CRUD 🔗</h2>
 
