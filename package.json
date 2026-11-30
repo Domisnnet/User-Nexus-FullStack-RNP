@@ -1,0 +1,29 @@
+{
+  "name": "user-nexus-fullstack-rnp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "User Nexus - Full Stack CRUD com React, Node.js e Prisma (RNP)",
+  "type": "module",
+  "scripts": {
+    "dev:back": "npm --prefix back-end run dev",
+    "dev:front": "npm --prefix front-end/app-react run dev",
+    "install:all": "npm install && npm --prefix back-end install && npm --prefix front-end/app-react install",
+    "build": "npm --prefix front-end/app-react run build",
+    "start": "npm --prefix back-end start"
+  },
+  "keywords": [
+    "react",
+    "node",
+    "prisma",
+    "fullstack",
+    "crud"
+  ],
+  "author": "DomisDev",
+  "license": "MIT",
+  "devDependencies": {
+    "prisma": "^8.0.0-rc.36"
+  },
+  "dependencies": {
+    "@prisma/client": "^7.10.1"
+  }
+}
