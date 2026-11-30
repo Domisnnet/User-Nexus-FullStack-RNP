@@ -43,8 +43,8 @@ Certifique-se de ter o **Node.js (versão 16+ ou superior)** e o **npm** (ou Yar
 Substitua o link abaixo pelo endereço real do seu projeto.
 
 ```bash
-git clone https://github.com/Domisnnet/Banco-de-dados-Orm-SQL
-cd banco-de-dados-ORM-SQL
+git clone https://github.com/Domisnnet/User-Nexus-FullStack-RNP
+cd User-Nexus-FullStack-RNP
 ```
 
 ---
@@ -53,7 +53,10 @@ cd banco-de-dados-ORM-SQL
 
 ```bash
 npm install
+```
 # ou
+
+```bash
 yarn install
 ```
 
