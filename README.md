@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="src/assets/images/badge-rnp.png" width="180" alt="RNP - React • Node • Prisma" />
+</p>
+
 ![Repo Size](https://img.shields.io/github/repo-size/Domisnnet/User-Nexus-FullStack-Rnp?style=flat&label=REPO%20SIZE&labelColor=2d333b&color=0969da)
 ![Stars](https://img.shields.io/github/stars/Domisnnet/User-Nexus-FullStack-Rnp?style=flat&label=STARS&labelColor=2d333b&color=0969da)
 ![Last Commit](https://img.shields.io/github/last-commit/Domisnnet/User-Nexus-FullStack-Rnp?style=flat&label=LAST%20COMMIT&labelColor=2d333b&color=2ea44f)
@@ -14,6 +18,7 @@
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase%20Hosting-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 [![Licença MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://github.com/Domisnnet/User-Nexus-FullStack-Rnp/blob/main/LICENSE)
+![Imagem Badge](src/assets/images/badge-rnp-mini.png)
 ![Imagem User](src/assets/images/user.png)
 
 
