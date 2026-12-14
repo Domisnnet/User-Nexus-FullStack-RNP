@@ -19,7 +19,7 @@
 
 > Bem-vindo ao repositório oficial do **User Nexus**! Este é um CRUD Full Stack completo criado com **React + Node + Prisma - RNP**, com front-end hospedado no `Firebase Hosting` e `Back End` hospedado no `Render`&nbsp;. O projeto permite cadastrar , listar , editar e deletar usuários , com tema claro/escuro , KPIs em tempo real e design Glassmorphism.
 
-<p aligh="left">
+<p align="left">
   <img src="src/assets/images/badge-rnp-mini.png" height="70" alt="RNP - React • Node • Prisma" />
 </p>
 <p align="right">
