@@ -14,13 +14,13 @@
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase%20Hosting-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 [![Licença MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://github.com/Domisnnet/User-Nexus-FullStack-Rnp/blob/main/LICENSE)
-<img src="src/assets/images/badge-rnp-mini.png" height="50" alt="RNP - React • Node • Prisma" />
 ![Imagem User](src/assets/images/user.png)
 
 
 > Bem-vindo ao repositório oficial do **User Nexus**! Este é um CRUD Full Stack completo criado com **React + Node + Prisma - RNP**, com front-end hospedado no `Firebase Hosting` e `Back End` hospedado no `Render`&nbsp;. O projeto permite cadastrar , listar , editar e deletar usuários , com tema claro/escuro , KPIs em tempo real e design Glassmorphism.
 
 <p align="center">
+  <img src="src/assets/images/badge-rnp-mini.png" height="60" alt="RNP - React • Node • Prisma" />
   <img src="src/assets/images/badge-rnp.png" width="180" alt="RNP - React • Node • Prisma" />
 </p>
 
