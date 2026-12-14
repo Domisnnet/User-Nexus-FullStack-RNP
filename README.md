@@ -22,7 +22,7 @@
 <p aligh="left">
   <img src="src/assets/images/badge-rnp-mini.png" height="70" alt="RNP - React • Node • Prisma" />
 </p>
-<p align="center">
+<p align="left">
   <img src="src/assets/images/badge-rnp.png" width="180" alt="RNP - React • Node • Prisma" />
 </p>
 
