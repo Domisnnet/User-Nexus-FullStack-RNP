@@ -14,7 +14,7 @@
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase%20Hosting-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 [![Licença MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://github.com/Domisnnet/User-Nexus-FullStack-Rnp/blob/main/LICENSE)
-<img src="src/assets/images/badge-rnp-mini.png" height="28" alt="RNP - React • Node • Prisma" />
+<img src="src/assets/images/badge-rnp-mini.png" height="50" alt="RNP - React • Node • Prisma" />
 ![Imagem User](src/assets/images/user.png)
 
 
@@ -23,6 +23,7 @@
 <p align="center">
   <img src="src/assets/images/badge-rnp.png" width="180" alt="RNP - React • Node • Prisma" />
 </p>
+
 
 ---
 
