@@ -4,11 +4,12 @@
 
 <p align="left">
   <img src="src/assets/images/badge-rnp-mini.png" height="28" alt="RNP - React • Node • Prisma" />
-  ![Repo Size](https://img.shields.io/github/repo-size/Domisnnet/User-Nexus-FullStack-Rnp?style=flat&label=REPO%20SIZE&labelColor=2d333b&color=0969da)
-  ![Stars](https://img.shields.io/github/stars/Domisnnet/User-Nexus-FullStack-Rnp?style=flat&label=STARS&labelColor=2d333b&color=0969da)
-  ![Last Commit](https://img.shields.io/github/last-commit/Domisnnet/User-Nexus-FullStack-Rnp?style=flat&label=LAST%20COMMIT&labelColor=2d333b&color=2ea44f)
-  ![Version RNP](https://img.shields.io/github/package-json/v/Domisnnet/User-Nexus-FullStack-Rnp?style=flat&label=VERSION%20RNP&labelColor=2d333b&color=61DAFB&logo=react&logoColor=white)
 </p>
+
+![Repo Size](https://img.shields.io/github/repo-size/Domisnnet/User-Nexus-FullStack-Rnp?style=flat&label=REPO%20SIZE&labelColor=2d333b&color=0969da)
+![Stars](https://img.shields.io/github/stars/Domisnnet/User-Nexus-FullStack-Rnp?style=flat&label=STARS&labelColor=2d333b&color=0969da)
+![Last Commit](https://img.shields.io/github/last-commit/Domisnnet/User-Nexus-FullStack-Rnp?style=flat&label=LAST%20COMMIT&labelColor=2d333b&color=2ea44f)
+![Version RNP](https://img.shields.io/github/package-json/v/Domisnnet/User-Nexus-FullStack-Rnp?style=flat&label=VERSION%20RNP&labelColor=2d333b&color=61DAFB&logo=react&logoColor=white)
 
 
 <h2 id="sobre-o-projeto">1. ⭐ User Nexus - Full Stack CRUD 🔗</h2>
