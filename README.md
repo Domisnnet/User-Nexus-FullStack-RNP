@@ -22,6 +22,7 @@
 
 
 > Bem-vindo ao Repositório Oficial do **User Nexus**! Este é um `CRUD Full Stack` completo criado com: 
+>
 > `React` + `Node` + `Prisma` - `RNP`
 >
 > <img src="src/assets/images/badge-rnp-mini-crop.png" height="30" alt="RNP - React • Node • Prisma" /> 
