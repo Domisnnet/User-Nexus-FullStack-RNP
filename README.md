@@ -31,6 +31,7 @@
 </P> 
 
 > Com Front End hospedado no `Firebase Hosting` e `Back End` hospedado no `Render.` 
+>
 > O projeto permite cadastrar , listar , editar e deletar usuários , com tema claro/escuro , KPI's em tempo real e Design Glassmorphism.
 
 ---
