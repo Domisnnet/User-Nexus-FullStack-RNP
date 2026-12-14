@@ -30,7 +30,7 @@
   <img src="src/assets/images/badge-rnp-mini-crop.png" height="30" alt="RNP - React • Node • Prisma"/>
 </P> 
 
-> Com Front End hospedado no `Firebase Hosting` e `Back End` hospedado no `Render.` &nbsp;
+> Com Front End hospedado no `Firebase Hosting` e `Back End` hospedado no `Render` .&nbsp;
 > O projeto permite cadastrar , listar , editar e deletar usuários , com tema claro/escuro , KPI's em tempo real e Design Glassmorphism.
 
 ---
