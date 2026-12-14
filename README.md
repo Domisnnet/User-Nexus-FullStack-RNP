@@ -2,10 +2,6 @@
   <img src="src/assets/images/badge-rnp.png" width="150" alt="RNP - React • Node • Prisma" />
 </p>
 
-<p align="left">
-  <img src="src/assets/images/badge-rnp-mini.png" height="28" alt="RNP - React • Node • Prisma" />
-</p>
-
 ![Repo Size](https://img.shields.io/github/repo-size/Domisnnet/User-Nexus-FullStack-Rnp?style=flat&label=REPO%20SIZE&labelColor=2d333b&color=0969da)
 ![Stars](https://img.shields.io/github/stars/Domisnnet/User-Nexus-FullStack-Rnp?style=flat&label=STARS&labelColor=2d333b&color=0969da)
 ![Last Commit](https://img.shields.io/github/last-commit/Domisnnet/User-Nexus-FullStack-Rnp?style=flat&label=LAST%20COMMIT&labelColor=2d333b&color=2ea44f)
@@ -26,6 +22,9 @@
 
 
 > Bem-vindo ao repositório oficial do **User Nexus**! Este é um CRUD Full Stack completo criado com **React + Node + Prisma - RNP**, com front-end hospedado no `Firebase Hosting` e `Back End` hospedado no `Render`&nbsp;. O projeto permite cadastrar , listar , editar e deletar usuários , com tema claro/escuro , KPIs em tempo real e design Glassmorphism.
+<p align="left">
+  <img src="src/assets/images/badge-rnp-mini-crop.png" height="52" alt="RNP - React • Node • Prisma" />
+</p>
 
 
 ---
