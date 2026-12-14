@@ -23,8 +23,7 @@ export default function App() {
   }
 
   useEffect(() => {
-    if (localStorage.getItem("tema") === "dark") setTemaEscuro(true);
-    carregarUsuarios();
+    if (localStorage.getItem("tema") === "dark") setTemaEscuro(true); carregarUsuarios();
   }, []);
 
   useEffect(() => { document.body.classList.toggle("dark-mode", temaEscuro);
@@ -58,9 +57,7 @@ export default function App() {
     } catch {
       setStatus("Erro desconhecido ao cadastrar");
       setTemErro(true);
-    } finally {
-      setCarregando(false);
-    }
+    } finally { setCarregando(false); }
   }
 
   async function deletarUsuario(id: number) {
@@ -70,10 +67,7 @@ export default function App() {
       setStatus("Usuario deletado com sucesso");
       setTemErro(false);
       await carregarUsuarios();
-    } catch {
-      setStatus("Erro ao deletar usuario");
-      setTemErro(true);
-    }
+    } catch { setStatus("Erro ao deletar usuario"); setTemErro(true); }
   }
 
   return (
